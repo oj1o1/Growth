@@ -1,0 +1,18 @@
+company:
+  name: dhruva
+  website: https://trydhruva.in
+  one_liner: Your personal recruiter for early-career success
+  offer: A free placement-readiness session and an aggregate batch report
+  audience: Final-year students and early-career graduates in India
+sender_role_default: Growth team
+markets: [india]
+channels:
+  placement_cell:   {enabled: true, format: email, effort: 0.3}
+  student_club:     {enabled: true, format: dm, effort: 0.5}
+  online_community: {enabled: true, format: post, effort: 0.8}
+  linkedin_content: {enabled: true, format: post, effort: 0.9}
+  campus_ambassador: {enabled: true, format: dm, effort: 0.4}
+score_weights: {reach: 0.35, access: 0.25, relevance: 0.25, effort: 0.15}
+recommend:
+  min_contacted: 20
+  min_signups: 10

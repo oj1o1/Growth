@@ -1,0 +1,35 @@
+name,city,state,type,website,students,nirf_rank,sample
+"Demo Institute of Technology, Pune",Pune,Maharashtra,Engineering,https://www.demo-it.ac.in/,2400,0,true
+"Example College of Commerce, Lucknow",Lucknow,Uttar Pradesh,Commerce,https://example-commerce.edu.in/,1500,0,true
+"Sample College of Commerce, Pune",Pune,Maharashtra,Commerce,,0,0,true
+"Demo College of Arts and Commerce, Pune",Pune,Maharashtra,Arts and Commerce,,0,120,true
+"Demo Institute of Management, Nagpur",Nagpur,Maharashtra,Management,,2600,0,true
+"Sample Institute of Engineering, Nagpur",Nagpur,Maharashtra,Engineering,,2600,0,true
+"Demo Institute of Arts and Commerce, Nashik",Nashik,Maharashtra,Arts and Commerce,,0,120,true
+"Test Institute of Engineering, Nashik",Nashik,Maharashtra,Engineering,,900,0,true
+"Sample College of Engineering, Mumbai",Mumbai,Maharashtra,Engineering,,2600,0,true
+"Demo School of Engineering, Mumbai",Mumbai,Maharashtra,Engineering,,1200,120,true
+"Sample Institute of Arts and Commerce, Bengaluru",Bengaluru,Karnataka,Arts and Commerce,,900,0,true
+"Demo School of Engineering, Bengaluru",Bengaluru,Karnataka,Engineering,,0,120,true
+"Test School of Management, Mysuru",Mysuru,Karnataka,Management,,2600,40,true
+"Test School of Commerce, Mysuru",Mysuru,Karnataka,Commerce,,4200,0,true
+"Sample Institute of Commerce, New Delhi",New Delhi,Delhi,Commerce,,900,0,true
+"Example School of Engineering, New Delhi",New Delhi,Delhi,Engineering,,4200,0,true
+"Test College of Computer Applications, Lucknow",Lucknow,Uttar Pradesh,Computer Applications,,350,0,true
+"Test Institute of Engineering, Lucknow",Lucknow,Uttar Pradesh,Engineering,,1800,0,true
+"Test Institute of Science, Kanpur",Kanpur,Uttar Pradesh,Science,,350,40,true
+"Example College of Engineering, Noida",Noida,Uttar Pradesh,Engineering,,1800,120,true
+"Test Institute of Science, Jaipur",Jaipur,Rajasthan,Science,,350,0,true
+"Demo Institute of Science, Chennai",Chennai,Tamil Nadu,Science,,1200,180,true
+"Test College of Engineering, Coimbatore",Coimbatore,Tamil Nadu,Engineering,,2600,180,true
+"Demo College of Commerce, Indore",Indore,Madhya Pradesh,Commerce,,1800,0,true
+"Demo College of Engineering, Bhopal",Bhopal,Madhya Pradesh,Engineering,,0,0,true
+"Example Institute of Arts and Commerce, Hyderabad",Hyderabad,Telangana,Arts and Commerce,,900,0,true
+"Test Institute of Science, Ahmedabad",Ahmedabad,Gujarat,Science,,600,0,true
+"Example Institute of Science, Kolkata",Kolkata,West Bengal,Science,,2600,40,true
+"Example School of Engineering, Kochi",Kochi,Kerala,Engineering,,2600,0,true
+"Test Institute of Computer Applications, Chandigarh",Chandigarh,Chandigarh,Computer Applications,,600,0,true
+"Sample Institute of Management, Visakhapatnam",Visakhapatnam,Andhra Pradesh,Management,,900,0,true
+"Sample College of Science, Patna",Patna,Bihar,Science,,1200,0,true
+"Test School of Management, Bhubaneswar",Bhubaneswar,Odisha,Management,,1800,120,true
+"Example Institute of Engineering, Guwahati",Guwahati,Assam,Engineering,,0,0,true

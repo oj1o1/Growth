@@ -1,0 +1,18 @@
+company:
+  name: tal
+  website: https://trytal.ai
+  one_liner: An AI talent agent for job seekers and employers
+  offer: A free talent-matching pilot for your graduating batch
+  audience: Job seekers and employers looking for early-career talent in India
+sender_role_default: Partnerships team
+markets: [india]
+channels:
+  placement_cell:   {enabled: true, format: email, effort: 0.3}
+  student_club:     {enabled: true, format: dm, effort: 0.5}
+  online_community: {enabled: true, format: post, effort: 0.8}
+  linkedin_content: {enabled: true, format: post, effort: 0.9}
+  campus_ambassador: {enabled: true, format: dm, effort: 0.4}
+score_weights: {reach: 0.35, access: 0.25, relevance: 0.25, effort: 0.15}
+recommend:
+  min_contacted: 20
+  min_signups: 10

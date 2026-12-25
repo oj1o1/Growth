@@ -1,0 +1,23 @@
+name,city,state,channel_type,url,audience_size,contact_name,contact,source_url,data_label,notes
+"Demo Institute of Technology, Pune",Pune,Maharashtra,placement_cell,https://www.demo-it.ac.in/,2400,,,,simulated,Engineering college with active T&P cell
+"Example College of Commerce, Lucknow",Lucknow,Uttar Pradesh,placement_cell,https://example-commerce.edu.in/,1500,,,,simulated,Commerce college with career development cell
+"Sample College of Commerce, Pune",Pune,Maharashtra,placement_cell,,0,,,,simulated,Commerce college
+"Demo College of Arts and Commerce, Pune",Pune,Maharashtra,placement_cell,,0,,,,simulated,Arts and Commerce college
+"Demo Institute of Management, Nagpur",Nagpur,Maharashtra,placement_cell,,2600,,,,simulated,Management college
+"Sample Institute of Engineering, Nagpur",Nagpur,Maharashtra,placement_cell,,2600,,,,simulated,Engineering college
+"Sample College of Engineering, Mumbai",Mumbai,Maharashtra,placement_cell,,2600,,,,simulated,Engineering college
+"Example School of Engineering, New Delhi",New Delhi,Delhi,placement_cell,,4200,,,,simulated,Engineering college with large batch
+"Test College of Computer Applications, Lucknow",Lucknow,Uttar Pradesh,placement_cell,,350,,,,simulated,Computer Applications college
+"Demo Institute of Science, Chennai",Chennai,Tamil Nadu,placement_cell,,1200,,,,simulated,Science college
+"Entrepreneurship Cell, Pune University",Pune,Maharashtra,student_club,,200,Rahul,,simulated,Active E-Cell with regular startup events
+"Career Development Society, Delhi University",New Delhi,Delhi,student_club,,350,Priya,,simulated,Student society focused on placement readiness
+"Tech Club, BMS College",Bengaluru,Karnataka,student_club,,150,Amit,,simulated,Technical club with industry connects
+"Placement Prep Circle, Mumbai University",Mumbai,Maharashtra,student_club,,400,Sneha,,simulated,Peer-driven placement preparation group
+"r/Indian_Academia",,,online_community,,45000,,,,simulated,Reddit community for Indian students and academics
+"Placement Season India (Telegram)",,,online_community,,12000,,,,simulated,Telegram group for placement updates and tips
+"Freshers Jobs India (Facebook)",,,online_community,,28000,,,,simulated,Facebook group for freshers job postings
+"Career Tips for Freshers",,,linkedin_content,,15000,,,,simulated,LinkedIn page about career guidance for freshers
+"Campus to Corporate",,,linkedin_content,,8000,,,,simulated,LinkedIn content about college-to-work transition
+"Campus Rep Program, Pune",Pune,Maharashtra,campus_ambassador,,50,,,,simulated,Student ambassador program for Pune campuses
+"Ambassador Network, Delhi",New Delhi,Delhi,campus_ambassador,,30,,,,simulated,Student brand ambassador network in Delhi
+"Student Partner Program, Bengaluru",Bengaluru,Karnataka,campus_ambassador,,40,,,,simulated,Campus partner program for Bengaluru colleges
